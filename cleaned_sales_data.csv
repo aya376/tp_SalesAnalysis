@@ -1,0 +1,21 @@
+date,product,sales,quantity,price,region,cluster
+2026-01-01,Product A,120,10,12.0,East,1
+2026-01-02,Product B,200,15,13.0,West,0
+2026-01-03,Product C,150,12,12.5,North,1
+2026-01-04,Product D,180,14,12.8,South,0
+2026-01-05,Product A,220,16,13.2,East,2
+2026-01-06,Product B,170,13,12.7,West,0
+2026-01-07,Product C,130,11,11.9,North,1
+2026-01-08,Product D,210,15,13.1,South,2
+2026-01-09,Product A,160,12,12.4,East,1
+2026-01-10,Product B,190,14,12.9,West,0
+2026-01-11,Product C,140,13,12.3,North,1
+2026-01-12,Product D,230,17,13.4,South,2
+2026-01-13,Product A,175,12,12.6,East,0
+2026-01-14,Product B,185,15,12.7,West,0
+2026-01-15,Product C,225,18,13.5,North,2
+2026-01-16,Product D,165,14,12.8,South,0
+2026-01-17,Product A,135,12,12.0,East,1
+2026-01-18,Product B,205,16,13.2,West,2
+2026-01-19,Product C,155,13,12.5,North,1
+2026-01-20,Product D,195,15,13.0,South,0
